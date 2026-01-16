@@ -2,7 +2,7 @@
 
 ## 🔌 Connections
 
-System oparty jest na mikrokontrolerze **NXP FRDM-KL05Z**. Poniżej znajdują się tabele połączeń z peryferiami.
+The system is designed for the **FRDM-KL05Z** microcontroller. Below is the wiring pinout for all connected peripherals.
 
 ### 🔊 Speaker (Waveshare)
 | FRDM-KL05Z | Speaker |
