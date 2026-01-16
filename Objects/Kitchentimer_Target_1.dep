@@ -1,0 +1,37 @@
+Dependencies for Project 'Kitchentimer', Target 'Target_1': (DO NOT MODIFY !)
+CompilerVersion: 6240000::V6.24::ARMCLANG
+F (.\main.c)(0x6949A6F2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/_Target_1-IC:/Users/krzys/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/krzys/AppData/Local/Arm/Packs/Keil/Keil.Kinetis_KLxx_DFP.1.15.1/Device/Include-D__UVISION_VERSION="543" -DMKL05Z32xxx4 -D_RTE_-o ./objects/main.o -MMD)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\Keil\Keil.Kinetis_KLxx_DFP.1.15.1\Device\Include\MKL05Z4.h)(0x69172E49)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm0plus.h)(0x69172B2B)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\Keil\Keil.Kinetis_KLxx_DFP.1.15.1\Device\Include\system_MKL05Z4.h)(0x69172E49)
+I (lcd1602.h)(0x6940000C)
+I (frdm_bsp.h)(0x693FFFF9)
+I (i2c.h)(0x693FFCD6)
+I (timer.h)(0x694984D2)
+F (.\pit.c)(0x694984D2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/_Target_1-IC:/Users/krzys/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/krzys/AppData/Local/Arm/Packs/Keil/Keil.Kinetis_KLxx_DFP.1.15.1/Device/Include-D__UVISION_VERSION="543" -DMKL05Z32xxx4 -D_RTE_-o ./objects/pit.o -MMD)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\Keil\Keil.Kinetis_KLxx_DFP.1.15.1\Device\Include\MKL05Z4.h)(0x69172E49)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm0plus.h)(0x69172B2B)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\Keil\Keil.Kinetis_KLxx_DFP.1.15.1\Device\Include\system_MKL05Z4.h)(0x69172E49)
+I (timer.h)(0x694984D2)
+F (.\timer.h)(0x694984D2)()
+F (.\lcd1602.c)(0x693FFCD6)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/_Target_1-IC:/Users/krzys/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/krzys/AppData/Local/Arm/Packs/Keil/Keil.Kinetis_KLxx_DFP.1.15.1/Device/Include-D__UVISION_VERSION="543" -DMKL05Z32xxx4 -D_RTE_-o ./objects/lcd1602.o -MMD)
+I (lcd1602.h)(0x6940000C)
+I (frdm_bsp.h)(0x693FFFF9)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\Keil\Keil.Kinetis_KLxx_DFP.1.15.1\Device\Include\MKL05Z4.h)(0x69172E49)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm0plus.h)(0x69172B2B)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\Keil\Keil.Kinetis_KLxx_DFP.1.15.1\Device\Include\system_MKL05Z4.h)(0x69172E49)
+I (i2c.h)(0x693FFCD6)
+F (.\i2c.c)(0x693FFCD6)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/_Target_1-IC:/Users/krzys/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/krzys/AppData/Local/Arm/Packs/Keil/Keil.Kinetis_KLxx_DFP.1.15.1/Device/Include-D__UVISION_VERSION="543" -DMKL05Z32xxx4 -D_RTE_-o ./objects/i2c.o -MMD)
+I (i2c.h)(0x693FFCD6)
+I (frdm_bsp.h)(0x693FFFF9)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\Keil\Keil.Kinetis_KLxx_DFP.1.15.1\Device\Include\MKL05Z4.h)(0x69172E49)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm0plus.h)(0x69172B2B)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\Keil\Keil.Kinetis_KLxx_DFP.1.15.1\Device\Include\system_MKL05Z4.h)(0x69172E49)
+F (.\lcd1602.h)(0x6940000C)()
+F (.\frdm_bsp.h)(0x693FFFF9)()
+F (.\music_samples.h)(0x69499CB9)()
+F (RTE/Device/MKL05Z32xxx4/startup_MKL05Z4.s)(0x6949A4CE)(--target=arm-arm-none-eabi -mcpu=cortex-m0plus -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4 -Wa,armasm,--pd,"__EVAL SETA 1"-I./RTE/_Target_1-IC:/Users/krzys/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/krzys/AppData/Local/Arm/Packs/Keil/Keil.Kinetis_KLxx_DFP.1.15.1/Device/Include-Wa,armasm,--pd,"__UVISION_VERSION SETA 543" -Wa,armasm,--pd,"MKL05Z32xxx4 SETA 1" -Wa,armasm,--pd,"_RTE_ SETA 1"-o ./objects/startup_mkl05z4.o)
+F (RTE/Device/MKL05Z32xxx4/system_MKL05Z4.c)(0x69172E49)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m0plus -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__EVAL -gdwarf-4 -O0 -ffunction-sections -Wall -Wextra -Wno-packed -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier-I./RTE/_Target_1-IC:/Users/krzys/AppData/Local/Arm/Packs/ARM/CMSIS/6.2.0/CMSIS/Core/Include-IC:/Users/krzys/AppData/Local/Arm/Packs/Keil/Keil.Kinetis_KLxx_DFP.1.15.1/Device/Include-D__UVISION_VERSION="543" -DMKL05Z32xxx4 -D_RTE_-o ./objects/system_mkl05z4.o -MMD)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\Keil\Keil.Kinetis_KLxx_DFP.1.15.1\Device\Include\MKL05Z4.h)(0x69172E49)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\ARM\CMSIS\6.2.0\CMSIS\Core\Include\core_cm0plus.h)(0x69172B2B)
+I (C:\Users\krzys\AppData\Local\Arm\Packs\Keil\Keil.Kinetis_KLxx_DFP.1.15.1\Device\Include\system_MKL05Z4.h)(0x69172E49)
